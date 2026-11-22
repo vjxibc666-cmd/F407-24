@@ -31,3 +31,6 @@ f407-24\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
 f407-24\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
 f407-24\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
 f407-24\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+f407-24\main.o: ../Core/Inc/delay.h
+f407-24\main.o: ../Core/Inc/app.h
+f407-24\main.o: D:\ARM\ARMCC\Bin\..\include\stdbool.h
